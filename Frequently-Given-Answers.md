@@ -8,7 +8,9 @@
   - How can I compare time of my solution with other solutions?
   - What do I do if the 8 kyus are all too hard for me?
   - How do I see the input of the failed test?
-  - Tests in this kata are wrong!
+  - Are tests in this kata wrong?
+  - My solution works locally but not on CW, why?
+  - I have a good solution but tests are too demanding and it times out!
 - Content
   - _"This task is pure math and has nothing to do with coding"_
 - Authoring
