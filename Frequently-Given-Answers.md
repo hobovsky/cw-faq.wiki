@@ -11,6 +11,7 @@
   - Are tests in this kata wrong?
   - My solution works locally but not on CW, why?
   - I have a good solution but tests are too demanding and it times out!
+  - I solved a 5 kyu kata and got only 8 points, but docs say I should get 21, why?
 - Content
   - _"This task is pure math and has nothing to do with coding"_
 - Authoring
