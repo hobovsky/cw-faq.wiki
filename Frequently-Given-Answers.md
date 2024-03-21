@@ -1,17 +1,19 @@
 - Training and solving kata
+  - Can I solve Codewars kata if I know nothing about programming? What do I do if the 8 kyus are all too hard for me?
+  - Should I create my solutions without using imports and libraries?
+  - Is using an IDE/imports/library functions cheating?
+  - Is googling cheating?
+  - Are tests in this kata wrong?
   - My solution returns correct answers, but Codewars insists it returns `undefined`/`None`, why?
   - My solutions fails a different test every time, why?
-  - Is googling cheating?
-  - Is using an IDE/imports/library functions cheating?
-  - Can I publish my solutions to Github?
-  - How can I delete my solution I don't like?
-  - How can I compare time of my solution with other solutions?
-  - Can I solve Codewars kata if I know nothing about programming? What do I do if the 8 kyus are all too hard for me?
-  - How do I see the input of the failed test?
-  - Are tests in this kata wrong?
   - My solution works locally but not on CW, why?
+  - How do I efficiently and reliably verify my solution locally?
+  - How do I see the input of the failed test?
   - I have a good solution but tests are too demanding and it times out!
   - I solved a 5 kyu kata and got only 8 points, but docs say I should get 21, why?
+  - How can I compare time of my solution with other solutions?
+  - Can I publish my solutions to Github?
+  - How can I delete my solution I don't like?
 - Content
   - _"This task is pure math and has nothing to do with coding"_
 - Authoring
