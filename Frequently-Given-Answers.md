@@ -4,7 +4,7 @@
   - Is using an IDE/imports/library functions cheating?
   - Is googling cheating?
   - Are tests in this kata wrong?
-  - My solution returns correct answers, but Codewars insists it returns `undefined`/`None`, why?
+  - I can see that my solution returns correct answers, but Codewars insists it returns `undefined`/`None`, why?
   - My solutions fails a different test every time, why?
   - My solution works locally but not on CW, why?
   - How do I efficiently and reliably verify my solution locally?
