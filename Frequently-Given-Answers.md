@@ -40,6 +40,18 @@
 
 ### Can I create kata for my class?
 
+Everyone with sufficient privileges can create kata, and so can you. However, creating kata for a class can be difficult.
+
+Currently, Codewars does not allow to create kata which would be "private", or accessible only to some selected group of users. As a consequence, every published kata becomes available to all users, becomes a part of the Codewars library of challenges, and as such has to conform to [kata authoring guidelines](https://docs.codewars.com/authoring/guidelines/kata). Experience shows that if a teacher is not at least a slightly experienced Codewars user or author, they can have problems coming up with an idea for a kata which would fit their course, and at the same time conform to requirements and standards of Codewars content.
+
+Unfortunately, currently there is no good workaround for this problem, and no good method for teachers to provide their own kata to students other than creating good quality kata which would get approved into the general library. One possibility is to create kata but do not publish them, but keep as drafts. The downside is that while users can train on draft kata, they cannot submit their solutions, and the solutions do not get stored in the system.
+
 ### Can I ask my students to create or translate kata?
+
+Everyone with sufficient privileges can create or translate kata, and so can your students. However, experience shows that it usually does not work well.
+
+Every published kata and translation has to conform to [Codewars Content Authoring Guidelines](https://docs.codewars.com/authoring/guidelines). Every published kata and translation becomes a subject of a scrutinous review of Codewars reviewers, and it is very likely (but not necessary!) that content published by students will not meet quality criteria required for Codewars kata. As a result, their kata can be downvoted, retired, or just never approved. In a similar manner, translations can collect a lot of remarks and requests for fixes and never get approved. Additionally, a sudden surge of possibly many low quality kata or translations will create a lot of effort for reviewers and content moderators.
+
+If you want your students to create or translate Codewars kata, you as their trainer should ensure that they know how to create Codewars kata of acceptable quality. Make sure they know the [guidelines]https://docs.codewars.com/authoring/guidelines), familiarize them with [authoring examples](https://www.codewars.com/collections/authoring-examples), and point them to documentation on authoring in the desired language (for example [Python](https://docs.codewars.com/languages/python/authoring) or [JavaScript](https://docs.codewars.com/languages/javascript/authoring)). Be prepared that despite of significant amount of effort it's still possible that their kata or translations will be not accepted.
 
 ### Can I ask my students to solve kata?
