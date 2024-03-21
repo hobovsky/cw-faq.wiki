@@ -56,6 +56,6 @@ If you want your students to create or translate Codewars kata, you as their tra
 
 ### Can I ask my students to solve kata?
 
-Every Codewars user can solve any kata they like, and so can your students. However, experience shows that some things can be tricky.
+Every Codewars user can solve any kata they like, and so can your students. However, experience shows that sometimes it can be tricky and go in a wrong direction.
 
 As a trainer, you are responsible for introducing your students to mechanisms of Codewars, explaining them how to [train on Codewars kata](https://docs.codewars.com/training/training-example), and [what to do when they run into problems](https://docs.codewars.com/training/troubleshooting). Students need to know what is allowed and what is not, what is cheating, and how to behave as a part of the Codewars community. In particular, the students have to be aware that it's not allowed to submit not their own solutions and code they did not write, including code found on the Internet and solutions on which they "worked together". It is very likely that submitting copied solutions will make them lose their points or get them banned.
