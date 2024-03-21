@@ -15,10 +15,10 @@
 - Content
   - _"This task is pure math and has nothing to do with coding"_
 - Authoring
-- Teaching
-  - Can I create kata for my class?
-  - Can I ask my students to create or translate kata?
-  - Can I ask my students to solve kata?
+- [Teaching](#teaching)
+  - [Can I create kata for my class?](#can-i-create-kata-for-my-class)
+  - [Can I ask my students to create or translate kata?](#can-i-ask-my-students-to-create-or-translate-kata)
+  - [Can I ask my students to solve kata?](#can-i-ask-my-students-to-solve-kata)
 - General Programming
   - How do I learn programming/Python/algorithms quickly? 
   - I need to solve my homework, please give me code.
@@ -34,3 +34,12 @@
 - General Codewars
   - How to change my profile picture?
   - I can't log in and keep getting redirected to the home page, why?
+
+
+## Teaching
+
+### Can I create kata for my class?
+
+### Can I ask my students to create or translate kata?
+
+### Can I ask my students to solve kata?
