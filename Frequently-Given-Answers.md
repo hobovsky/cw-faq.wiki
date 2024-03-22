@@ -34,8 +34,8 @@
   - ~~How do I join a clan?~~
   - ~~How do I find my friend on Codewars?~~
   - ~~How can I participate in clan duels or other activities?~~
-- General Codewars
-  - ~~How to change my profile picture?~~
+- [General Codewars](#general-codewars)
+  - How to change my profile picture?
   - ~~I can't log in and keep getting redirected to the home page, why?~~
 
 ## Training and solving kata
@@ -95,3 +95,11 @@ If you want your students to create or translate Codewars kata, as their educato
 Every Codewars user can solve any kata they like, and so can your students. However, experience shows that sometimes it can be tricky and lead in the wrong direction.
 
 As an educator, you are responsible for introducing your students to the workings of Codewars, explaining how to [train on Codewars kata](https://docs.codewars.com/training/training-example), and [what to do when they encounter problems](https://docs.codewars.com/training/troubleshooting). Students need to know what is allowed and what is not, what constitutes cheating, and how to behave as part of the Codewars community. In particular, students must be aware that it is not allowed to submit solutions that are not their own or code they did not write. This includes code found on the internet and solutions they "worked on together." Submitting copied solutions is highly likely to result in loss of points or even a ban.
+
+## General Codewars
+
+### How to change my profile picture?
+
+Currently, the only option is to link your Codewars account with your GitHub account. Codewars will use your GitHub avatar as your profile picture.
+
+Functionality to upload and use profile pictures is planned to be added directly to Codewars, but it's not available yet.
