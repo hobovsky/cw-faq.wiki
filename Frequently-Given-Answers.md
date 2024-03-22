@@ -41,23 +41,23 @@
 
 ### Can I solve Codewars kata if I know nothing about programming? What do I do if the 8 kyus are all too hard for me?
 
-To solve even the easiest, 8 kyu kata, you need to have some very basic knowledge about programming.
+To solve even the easiest 8 kyu kata, you need to have some very basic knowledge about programming.
 
-Codewars is not designed to be a learning platform: it does not provide tutorials, courses, introductory articles about programming, or any other learning material. Codewars is meant to be a _training_ platform which asks you to use the knowledge you already have, or stimulates you to find the knowledge you might be missing.
+Codewars isn't designed to be a learning platform; it doesn't provide tutorials, courses, introductory articles about programming, or any other learning material. Codewars is meant to be a training platform that asks you to use the knowledge you already have or stimulates you to find the knowledge you might be missing.
 
-Usually, the minimal amount of programming you need to know to train on Codewars kata is the things which you can see in initial solution setups of the 8 kyu kata. In a vast majority of 8 kyu kata, their solution setup consists of a template of a single function you need to implement. This means that it is very helpful to know what are functions, how to create a function in your language, how functions are called, how functions accept inputs, what are function arguments, and how functions return results. Some other kata (but not many) may ask you to assign a value to a variable, or to create a regular expression, or a macro: in such cases, you need to know what are variables and how to use them, what are regular expressions, or macros.
+Usually, the minimal amount of programming you need to know to train on Codewars kata is the things you can see in initial solution setups of the 8 kyu kata. In the vast majority of 8 kyu kata, their solution setup consists of a template of a single function you need to implement. This means that it's very helpful to know what functions are, how to create a function in your language, how functions are called, how functions accept inputs, what function arguments are, and how functions return results. Some other kata (but not many) may ask you to assign a value to a variable or to create a regular expression or a macro. In such cases, you need to know what variables are and how to use them, what regular expressions are, or what macros are.
 
-You are expected to find and gain this knowledge by yourself, as a part of your learning plan: be it a school, a course, a bootcamp, or your own learning routine. You can also ask for help in the `#beginners` channel of Codewars Discord server. 
+You're expected to find and gain this knowledge by yourself as part of your learning plan, whether it's through school, a course, a bootcamp, or your own learning routine. You can also ask for help in the `#beginners` channel of the Codewars Discord server.
 
 ## Teaching
 
 ### Can I create kata for my class?
 
-Everyone with sufficient privileges can create kata, and so can you. However, creating kata for a class can be difficult.
+Everyone with sufficient privileges can create kata, and so can you. However, creating kata for a class can be challenging.
 
-Currently, Codewars does not allow to create kata which would be "private", or accessible only to some selected group of users. As a consequence, every published kata becomes available to all users, becomes a part of the Codewars library of challenges, and as such has to conform to [kata authoring guidelines](https://docs.codewars.com/authoring/guidelines/kata). Experience shows that if a teacher is not at least a slightly experienced Codewars user or author, they can have problems coming up with an idea for a kata which would fit their course, and at the same time conform to requirements and standards of Codewars content.
+Currently, Codewars doesn't allow creating kata that would be "private" or accessible only to a selected group of users. As a consequence, every published kata becomes available to all users, becoming a part of the Codewars library of challenges, and thus must conform to [kata authoring guidelines](https://docs.codewars.com/authoring/guidelines/kata). Experience shows that if a teacher is not at least slightly experienced as a Codewars user or author, they can have trouble coming up with an idea for a kata that fits their course while also adhering to the requirements and standards of Codewars content.
 
-Unfortunately, currently there is no good workaround for this problem, and no good method for teachers to provide their own kata to students other than creating good quality kata which would get approved into the general library. One possibility is to create kata but do not publish them, but keep as drafts. The downside is that while users can train on draft kata, they cannot submit their solutions, and the solutions do not get stored in the system.
+Unfortunately, there's currently no ideal workaround for this issue, and no perfect method for teachers to provide their own kata to students other than creating high-quality kata that would be approved for the general library. One option is to create kata but not publish them, keeping them as drafts. However, the downside is that while users can train on draft kata, they cannot submit their solutions, and the solutions are not stored in the system.
 
 ### Can I ask my students to create or translate kata?
 
