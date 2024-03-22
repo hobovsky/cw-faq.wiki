@@ -2,6 +2,7 @@
   - Can I solve Codewars kata if I know nothing about programming? What do I do if the 8 kyus are all too hard for me?
   - Should I create my solutions without using imports and libraries?
   - Is using an IDE/imports/library functions cheating?
+  - Is hardcoding cheating?
   - Is googling cheating?
   - Are tests in this kata wrong?
   - I can see that my solution returns correct answers, but Codewars insists it returns `undefined`/`None`, why?
@@ -54,6 +55,13 @@ You're expected to find and gain this knowledge by yourself as part of your lear
 Generally, using imports and libraries is allowed and considered fair game on Codewars. The installed modules are available for anyone to use, allowing for efficient coding practices and leveraging existing solutions. In professional programming environments, it's common practice to utilize libraries rather than reinventing the wheel with every project. This approach promotes code reuse, accelerates development, and ensures the reliability of widely tested libraries.
 
 However, it's essential to note that some kata may explicitly block the use of libraries. Additionally, using libraries that can manipulate or alter the tests is strictly prohibited. In such cases, it's important to adhere to the specific requirements outlined in the kata instructions to maintain fairness and integrity within the Codewars community.
+
+### Is using an IDE/imports/library functions cheating?
+
+Using an IDE, imports, or library functions is not considered cheating on Codewars. It's perfectly acceptable to work on your solutions locally in an IDE and then paste them into Codewars for submission. This practice allows you to take advantage of the features and conveniences offered by your preferred development environment while still participating in the Codewars challenges.
+
+Similarly, using libraries in your solutions is generally acceptable, provided they are not explicitly blocked in the kata or used to tamper with the tests. Leveraging libraries allows you to access pre-built functionality, enhancing the efficiency and effectiveness of your code. However, it's crucial to adhere to the guidelines and restrictions outlined in each kata to maintain fairness and uphold the integrity of the Codewars platform. As long as you're utilizing these tools and resources within the boundaries of the rules, you're engaging in fair and legitimate problem-solving on Codewars.
+
 
 ## Teaching
 
