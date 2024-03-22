@@ -70,7 +70,7 @@ However, it's essential to draw a clear line between legitimate research and dis
 
 ### I can see that my solution returns correct answers, but Codewars insists it returns `undefined`/`None`, why?
 
-The most common reason for this issue is when your solution prints the answer to standard output instead of returning it from the solution function. Codewars tests require the answer to be returned, not printed. Refer to [this bullet point](https://docs.codewars.com/training/troubleshooting/#.print-vs-return) in the Troubleshooting Guide and the [Writing a solution](https://docs.codewars.com/training/training-example#writing-a-solution) section of the "How to train on a Codewars kata" guide for more information.
+The most common reason for this issue is when your solution prints the answer to standard output instead of returning it from the solution function. Codewars tests require the answer to be returned, not printed. Refer to [this bullet point](https://docs.codewars.com/training/troubleshooting/#.print-vs-return) in the "Troubleshooting your solution" guide and the [Writing a solution](https://docs.codewars.com/training/training-example#writing-a-solution) section of the "How to train on a Codewars kata" guide for more information.
 
 ## Teaching
 
