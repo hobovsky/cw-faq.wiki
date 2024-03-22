@@ -49,7 +49,7 @@ Usually, the minimal amount of programming you need to know to train on Codewars
 
 You're expected to find and gain this knowledge by yourself as part of your learning plan, whether it's through school, a course, a bootcamp, or your own learning routine. You can also ask for help in the `#beginners` channel of the Codewars Discord server.
 
-## Should I create my solutions without using imports and libraries?
+### Should I create my solutions without using imports and libraries?
 
 Generally, using imports and libraries is allowed and considered fair game on Codewars. The installed modules are available for anyone to use, allowing for efficient coding practices and leveraging existing solutions. In professional programming environments, it's common practice to utilize libraries rather than reinventing the wheel with every project. This approach promotes code reuse, accelerates development, and ensures the reliability of widely tested libraries.
 
