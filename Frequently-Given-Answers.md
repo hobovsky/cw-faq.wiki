@@ -68,6 +68,10 @@ Googling for functions, algorithms, papers, and pseudocode is not considered che
 
 However, it's essential to draw a clear line between legitimate research and dishonest cheating. Googling for ready-made code or solutions to Codewars kata with the intention of copying them is not permissible and violates the platform's rules. Using solutions obtained from the internet to gain points or bypass the challenges on Codewars is strictly prohibited and can result in penalties, including potential banning from the platform.
 
+### I can see that my solution returns correct answers, but Codewars insists it returns `undefined`/`None`, why?
+
+The most common reason for this issue is when your solution prints the answer to standard output instead of returning it from the solution function. Codewars tests require the answer to be returned, not printed. Refer to [this bullet point](https://docs.codewars.com/training/troubleshooting/#.print-vs-return) in the Troubleshooting Guide and the [Writing a solution](https://docs.codewars.com/training/training-example#writing-a-solution) section of the "How to train on a Codewars kata" guide for more information.
+
 ## Teaching
 
 ### Can I create kata for my class?
