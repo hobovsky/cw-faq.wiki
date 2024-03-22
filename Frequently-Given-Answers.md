@@ -62,6 +62,11 @@ Using an IDE, imports, or library functions is not considered cheating on Codewa
 
 Similarly, using libraries in your solutions is generally acceptable, provided they are not explicitly blocked in the kata or used to tamper with the tests. Leveraging libraries allows you to access pre-built functionality, enhancing the efficiency and effectiveness of your code. However, it's crucial to adhere to the guidelines and restrictions outlined in each kata to maintain fairness and uphold the integrity of the Codewars platform. As long as you're utilizing these tools and resources within the boundaries of the rules, you're engaging in fair and legitimate problem-solving on Codewars.
 
+### Is googling cheating?
+
+Googling for functions, algorithms, papers, and pseudocode is not considered cheating on Codewars. Conducting research to find information that helps you understand concepts, implement algorithms, or solve problems is a natural part of the coding process. Utilizing online resources to expand your knowledge and find guidance is encouraged, as it can enhance your learning and problem-solving abilities.
+
+However, it's essential to draw a clear line between legitimate research and dishonest cheating. Googling for ready-made code or solutions to Codewars kata with the intention of copying them is not permissible and violates the platform's rules. Using solutions obtained from the internet to gain points or bypass the challenges on Codewars is strictly prohibited and can result in penalties, including potential banning from the platform.
 
 ## Teaching
 
