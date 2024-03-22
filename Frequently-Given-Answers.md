@@ -11,7 +11,7 @@
   - ~~How do I efficiently and reliably verify my solution locally?~~
   - ~~How do I see the input of the failed test?~~
   - ~~I have a good solution but tests are too demanding and it times out!~~
-  - ~~I solved a 5 kyu kata and got only 8 points, but docs say I should get 21, why?~~
+  - I solved a 5 kyu kata and got only 8 points, but docs say I should get 21, why?
   - ~~How can I compare time of my solution with other solutions?~~
   - ~~Can I publish my solutions to Github?~~
   - ~~How can I delete my solution I don't like?~~
@@ -71,6 +71,12 @@ However, it's essential to draw a clear line between legitimate research and dis
 ### I can see that my solution returns correct answers, but Codewars insists it returns `undefined`/`None`, why?
 
 The most common reason for this issue is when your solution prints the answer to standard output instead of returning it from the solution function. Codewars tests require the answer to be returned, not printed. Refer to [this bullet point](https://docs.codewars.com/training/troubleshooting/#.print-vs-return) in the "Troubleshooting your solution" guide and the [Writing a solution](https://docs.codewars.com/training/training-example#writing-a-solution) section of the "How to train on a Codewars kata" guide for more information.
+
+### I solved a 5 kyu kata and got only 8 points, but docs say I should get 21, why?
+
+You may have confused [Honor Points](https://docs.codewars.com/gamification/honor#honor-points) with [Rank Score](https://docs.codewars.com/gamification/ranks#awarded-score).
+
+Codewars employs two distinct metrics and provides rewards accordingly: Honor Points and Rank Score. Moreover, ranks are tracked separately for each language and overall. Overall rank advancement is only possible through solving kata. Honor can be earned in various ways, such as solving kata, creating kata, translating, and more. This complexity can lead to confusion, particularly since Rank Score isn't visibly displayed on the Codewars website.
 
 ## Teaching
 
