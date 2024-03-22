@@ -1,4 +1,4 @@
-- Training and solving kata
+- [Training and solving kata](#training-and-solving-kata)
   - Can I solve Codewars kata if I know nothing about programming? What do I do if the 8 kyus are all too hard for me?
   - Should I create my solutions without using imports and libraries?
   - Is using an IDE/imports/library functions cheating?
@@ -37,6 +37,17 @@
   - How to change my profile picture?
   - I can't log in and keep getting redirected to the home page, why?
 
+## Training and solving kata
+
+### Can I solve Codewars kata if I know nothing about programming? What do I do if the 8 kyus are all too hard for me?
+
+To solve even the easiest, 8 kyu kata, you need to have some very basic knowledge about programming.
+
+Codewars is not designed to be a learning platform: it does not provide tutorials, courses, introductory articles about programming, or any other learning material. Codewars is meant to be a _training_ platform which asks you to use the knowledge you already have, or stimulates you to find the knowledge you might be missing.
+
+Usually, the minimal amount of programming you need to know to train on Codewars kata is the things which you can see in initial solution setups of the 8 kyu kata. In a vast majority of 8 kyu kata, their solution setup consists of a template of a single function you need to implement. This means that it is very helpful to know what are functions, how to create a function in your language, how functions are called, how functions accept inputs, what are function arguments, and how functions return results. Some other kata (but not many) may ask you to assign a value to a variable, or to create a regular expression, or a macro: in such cases, you need to know what are variables and how to use them, what are regular expressions, or macros.
+
+You are expected to find and gain this knowledge by yourself, as a part of your learning plan: be it a school, a course, a bootcamp, or your own learning routine. You can also ask for help in the `#beginners` channel of Codewars Discord server. 
 
 ## Teaching
 
