@@ -74,7 +74,7 @@ The most common reason for this issue is when your solution prints the answer to
 
 ### I solved a 5 kyu kata and got only 8 points, but docs say I should get 21, why?
 
-You may have confused [Honor Points](https://docs.codewars.com/gamification/honor#honor-points) with [Rank Score](https://docs.codewars.com/gamification/ranks#awarded-score).
+You may have confused [Honor Points](https://docs.codewars.com/gamification/honor#honor-points) with [Rank Score](https://docs.codewars.com/gamification/ranks#awarded-score). Solving a 5 kyu kata awards you 8 Honor Points and 21 Rank Score.
 
 Codewars employs two distinct metrics and provides rewards accordingly: Honor Points and Rank Score. Moreover, ranks are tracked separately for each language and overall. Overall rank advancement is only possible through solving kata. Honor can be earned in various ways, such as solving kata, creating kata, translating, and more. This complexity can lead to confusion, particularly since Rank Score isn't visibly displayed on the Codewars website.
 
