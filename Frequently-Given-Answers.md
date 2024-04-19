@@ -104,7 +104,7 @@ As an educator, you are responsible for introducing your students to the working
 
 ## General Programming
 
-### Please help me create/fix my e-Commerce site/a Discord bot/some other application!~~
+### Please help me create/fix my e-Commerce site/a Discord bot/some other application!
 
 We are sorry, but we most probably do not know how and we may not be able to assist you with creating or fixing your e-Commerce site, Discord bot, or any other application.
 
