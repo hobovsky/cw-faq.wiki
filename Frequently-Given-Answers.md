@@ -22,10 +22,10 @@
   - Can I create kata for my class?
   - Can I ask my students to create or translate kata?
   - Can I ask my students to solve kata?
-- General Programming
+- [General Programming](#general-programming)
   - ~~How do I learn programming/Python/algorithms quickly?~~
   - ~~I need to solve my homework, please give me code.~~
-  - ~~Please help me create/fix my e-Commerce site/a Discord bot/some other application!~~
+  - Please help me create/fix my e-Commerce site/a Discord bot/some other application!
   - ~~What is The Best Language/library/framework to Learn?~~
   - ~~What is a good beginner's tutorial for Python/JavaScript/Machine Learning?~~
   - ~~What should I learn if I want to get into data science/game development/AI?~~
@@ -101,6 +101,14 @@ If you want your students to create or translate Codewars kata, as their educato
 Every Codewars user can solve any kata they like, and so can your students. However, experience shows that sometimes it can be tricky and lead in the wrong direction.
 
 As an educator, you are responsible for introducing your students to the workings of Codewars, explaining how to [train on Codewars kata](https://docs.codewars.com/training/training-example), and [what to do when they encounter problems](https://docs.codewars.com/training/troubleshooting). Students need to know what is allowed and what is not, what constitutes cheating, and how to behave as part of the Codewars community. In particular, students must be aware that it is not allowed to submit solutions that are not their own or code they did not write. This includes code found on the internet and solutions they "worked on together." Submitting copied solutions is highly likely to result in loss of points or even a ban.
+
+## General Programming
+
+### Please help me create/fix my e-Commerce site/a Discord bot/some other application!~~
+
+We are sorry, but we most probably do not know how and we may not be able to assist you with creating or fixing your e-Commerce site, Discord bot, or any other application.
+
+Codewars is a community comprised mostly of learners, hobbyists, and individuals who enjoy coding. While some members may have professional experience, it's improbable that any of us specialize in Discord bots, Spring, Laravel, Maven, or any other specific topic you may require help with. You can post your question on the Codewars Discord by starting a dedicated thread in one of the general channels like `#java` or `#SQL`, or you can create a thread in the `#posts` section. However, for optimal results, we suggest seeking assistance on forums specifically tailored to your query, such as a Spring forum, PHP Discord server, or other programming communities like Stack Overflow or relevant subreddits.
 
 ## General Codewars
 
