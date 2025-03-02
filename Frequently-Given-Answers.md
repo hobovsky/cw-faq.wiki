@@ -1,5 +1,6 @@
 - [Training and solving kata](#training-and-solving-kata)
   - Can I solve Codewars kata if I know nothing about programming? What do I do if the 8 kyus are all too hard for me?
+  - How can I find the easiest challenges?
   - Should I create my solutions without using imports and libraries?
   - Is using an IDE/imports/library functions cheating?
   - ~~Is hardcoding cheating?~~
@@ -49,6 +50,10 @@ Codewars isn't designed to be a learning platform; it doesn't provide tutorials,
 Usually, the minimal amount of programming you need to know to train on Codewars kata is the things you can see in initial solution setups of the 8 kyu kata. In the vast majority of 8 kyu kata, their solution setup consists of a template of a single function you need to implement. This means that it's very helpful to know what functions are, how to create a function in your language, how functions are called, how functions accept inputs, what function arguments are, and how functions return results. Some other kata (but not many) may ask you to assign a value to a variable or to create a regular expression or a macro. In such cases, you need to know what variables are and how to use them, what regular expressions are, or what macros are.
 
 You're expected to find and gain this knowledge by yourself as part of your learning plan, whether it's through school, a course, a bootcamp, or your own learning routine. You can also ask for help in the `#beginners` channel of the Codewars Discord server.
+
+### How can I find the easiest challenges?
+
+If you want to find the easiest Codewars challenges, you can use the [kata search page](https://www.codewars.com/kata/my-languages) and set your filter to **Difficulty: 8kyu, 7kyu** and sort by **Most Completed** ([link](https://www.codewars.com/kata/search/my-languages?q=&r%5B%5D=-8&r%5B%5D=-7&xids=played&beta=false&order_by=total_completed%20desc)). The easiest kata tend to have the most completions.
 
 ### Should I create my solutions without using imports and libraries?
 
