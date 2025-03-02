@@ -53,7 +53,7 @@ You're expected to find and gain this knowledge by yourself as part of your lear
 
 ### How can I find the easiest challenges?
 
-If you want to find the easiest Codewars challenges, you can use the [kata search page](https://www.codewars.com/kata/my-languages) and set your filter to **Difficulty: 8kyu, 7kyu** and sort by **Most Completed** ([link](https://www.codewars.com/kata/search/my-languages?q=&r%5B%5D=-8&r%5B%5D=-7&xids=played&beta=false&order_by=total_completed%20desc)). The easiest kata tend to have the most completions.
+If you want to find the easiest Codewars challenges, you can use the [kata search page](https://www.codewars.com/kata/my-languages) and set your filter to `Difficulty: 8kyu, 7kyu` and sort by `Most Completed` ([link](https://www.codewars.com/kata/search/my-languages?q=&r%5B%5D=-8&r%5B%5D=-7&xids=played&beta=false&order_by=total_completed%20desc)). The easiest kata tend to have the most completions.
 
 ### Should I create my solutions without using imports and libraries?
 
