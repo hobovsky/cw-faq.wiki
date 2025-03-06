@@ -23,13 +23,14 @@
   - Can I create kata for my class?
   - Can I ask my students to create or translate kata?
   - Can I ask my students to solve kata?
-- [General Programming](#general-programming)
-  - ~~How do I learn programming/Python/algorithms quickly?~~
+- [Learning](#learning)
+  - How do I learn programming/Python/algorithms quickly?
+  - What should I learn if I want to get into data science/game development/AI?
   - ~~I need to solve my homework, please give me code.~~
-  - Please help me create/fix my e-Commerce site/a Discord bot/some other application!
   - ~~What is The Best Language/library/framework to Learn?~~
   - ~~What is a good beginner's tutorial for Python/JavaScript/Machine Learning?~~
-  - ~~What should I learn if I want to get into data science/game development/AI?~~
+- [General programming](#general-programming)
+  - Please help me create/fix my e-Commerce site/a Discord bot/some other application!
 - Community and Users
   - ~~How do I create a clan?~~
   - ~~How do I join a clan?~~
@@ -106,6 +107,16 @@ If you want your students to create or translate Codewars kata, as their educato
 Every Codewars user can solve any kata they like, and so can your students. However, experience shows that sometimes it can be tricky and lead in the wrong direction.
 
 As an educator, you are responsible for introducing your students to the workings of Codewars, explaining how to [train on Codewars kata](https://docs.codewars.com/training/training-example), and [what to do when they encounter problems](https://docs.codewars.com/training/troubleshooting). Students need to know what is allowed and what is not, what constitutes cheating, and how to behave as part of the Codewars community. In particular, students must be aware that it is not allowed to submit solutions that are not their own or code they did not write. This includes code found on the internet and solutions they "worked on together." Submitting copied solutions is highly likely to result in loss of points or even a ban.
+
+## Learning
+
+### How do I learn programming/Python/algorithms quickly?
+
+Check the roadmaps available at [roadmaps.sh](https://roadmap.sh/roadmaps) for some suggestions.
+
+### What should I learn if I want to get into data science/game development/AI?
+
+Check the roadmaps available at [roadmaps.sh](https://roadmap.sh/roadmaps) for some suggestions.
 
 ## General Programming
 
